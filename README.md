@@ -85,4 +85,4 @@ Because the Google Mobile Ads plugin is not included, `GameController` and `Ads`
 
 ---
 
-Copyright (c) 2026 TheAlmightyLootius. All rights reserved.
+Copyright (c) 2019 Alexander Yokota. All rights reserved.
