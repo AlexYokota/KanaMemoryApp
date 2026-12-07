@@ -1,0 +1,1417 @@
+fileFormatVersion: 2
+guid: 17c4929aeda403046a9cb9d0a3063e0e
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 1419986614401931922
+    second: cardsheet_hiragana_0
+  - first:
+      213: -1617546653042277072
+    second: cardsheet_hiragana_1
+  - first:
+      213: 744236230228892013
+    second: cardsheet_hiragana_2
+  - first:
+      213: -5489717913563757035
+    second: cardsheet_hiragana_3
+  - first:
+      213: -3521658039708671189
+    second: cardsheet_hiragana_4
+  - first:
+      213: 9172356751447611276
+    second: cardsheet_hiragana_5
+  - first:
+      213: 7608908410475368919
+    second: cardsheet_hiragana_6
+  - first:
+      213: -1011014866128530494
+    second: cardsheet_hiragana_7
+  - first:
+      213: 4906396320160824747
+    second: cardsheet_hiragana_8
+  - first:
+      213: -7194318536899394831
+    second: cardsheet_hiragana_9
+  - first:
+      213: 7404740775200489359
+    second: cardsheet_hiragana_10
+  - first:
+      213: 1420396644477614811
+    second: cardsheet_hiragana_11
+  - first:
+      213: -7374584946408452219
+    second: cardsheet_hiragana_12
+  - first:
+      213: 1398384424770379662
+    second: cardsheet_hiragana_13
+  - first:
+      213: -4902135789645105782
+    second: cardsheet_hiragana_14
+  - first:
+      213: 3957552297691877747
+    second: cardsheet_hiragana_15
+  - first:
+      213: -4393758242987917095
+    second: cardsheet_hiragana_16
+  - first:
+      213: 8341962083540733869
+    second: cardsheet_hiragana_17
+  - first:
+      213: 6820698805112089469
+    second: cardsheet_hiragana_18
+  - first:
+      213: 3559744391092234427
+    second: cardsheet_hiragana_19
+  - first:
+      213: -8705558021344876574
+    second: cardsheet_hiragana_20
+  - first:
+      213: -7692512772422839425
+    second: cardsheet_hiragana_21
+  - first:
+      213: -1372536797982342982
+    second: cardsheet_hiragana_22
+  - first:
+      213: -384377051782858215
+    second: cardsheet_hiragana_23
+  - first:
+      213: -7332495030118273675
+    second: cardsheet_hiragana_24
+  - first:
+      213: -2881726051220117799
+    second: cardsheet_hiragana_25
+  - first:
+      213: -5839037605556702808
+    second: cardsheet_hiragana_26
+  - first:
+      213: -7102354286879758258
+    second: cardsheet_hiragana_27
+  - first:
+      213: 2931197213679026562
+    second: cardsheet_hiragana_28
+  - first:
+      213: -7481270970190096484
+    second: cardsheet_hiragana_29
+  - first:
+      213: -3395835102726978229
+    second: cardsheet_hiragana_30
+  - first:
+      213: -2271317867205338640
+    second: cardsheet_hiragana_31
+  - first:
+      213: -191359396478508459
+    second: cardsheet_hiragana_32
+  - first:
+      213: -4710169221301529678
+    second: cardsheet_hiragana_33
+  - first:
+      213: 3554877270139216266
+    second: cardsheet_hiragana_34
+  - first:
+      213: -4348235111987488674
+    second: cardsheet_hiragana_35
+  - first:
+      213: -1220763028998468020
+    second: cardsheet_hiragana_36
+  - first:
+      213: 6389546584951951859
+    second: cardsheet_hiragana_37
+  - first:
+      213: -4373226253278458202
+    second: cardsheet_hiragana_38
+  - first:
+      213: 2600030856637131579
+    second: cardsheet_hiragana_39
+  - first:
+      213: -2020641219630880290
+    second: cardsheet_hiragana_40
+  - first:
+      213: -6862823096144494552
+    second: cardsheet_hiragana_41
+  - first:
+      213: 1321608932156476062
+    second: cardsheet_hiragana_42
+  - first:
+      213: 7733821042114906790
+    second: cardsheet_hiragana_43
+  - first:
+      213: 151836459232919525
+    second: cardsheet_hiragana_44
+  - first:
+      213: -7718270640662341403
+    second: cardsheet_hiragana_45
+  - first:
+      213: -5338410276628327622
+    second: hiragana_0
+  - first:
+      213: -9099475562972229447
+    second: hiragana_1
+  - first:
+      213: 9118964435472019680
+    second: hiragana_2
+  - first:
+      213: -4053009089681399451
+    second: hiragana_3
+  - first:
+      213: -7634680470993888540
+    second: hiragana_4
+  - first:
+      213: 8644096933874317170
+    second: hiragana_5
+  - first:
+      213: -4847694873288618297
+    second: hiragana_6
+  - first:
+      213: 4017158599652692819
+    second: hiragana_7
+  - first:
+      213: 3135248499906915535
+    second: hiragana_8
+  - first:
+      213: 527116763346140610
+    second: hiragana_9
+  - first:
+      213: 5053258467394036722
+    second: hiragana_10
+  - first:
+      213: -692101998479007247
+    second: hiragana_11
+  - first:
+      213: -5589557772207689046
+    second: hiragana_12
+  - first:
+      213: 5065011136352748492
+    second: hiragana_13
+  - first:
+      213: -5624832879133686831
+    second: hiragana_14
+  - first:
+      213: -3839448718549532739
+    second: hiragana_15
+  - first:
+      213: -7548641104136579432
+    second: hiragana_16
+  - first:
+      213: -5912283739100981230
+    second: hiragana_17
+  - first:
+      213: 1101571594091869898
+    second: hiragana_18
+  - first:
+      213: 4396500459600654092
+    second: hiragana_19
+  - first:
+      213: 2542836275471973119
+    second: hiragana_20
+  - first:
+      213: 4091592114800062239
+    second: hiragana_21
+  - first:
+      213: 1216247045654143555
+    second: hiragana_22
+  - first:
+      213: -5520412892015091196
+    second: hiragana_23
+  - first:
+      213: -2045133487475866992
+    second: hiragana_24
+  - first:
+      213: -6190026775528261245
+    second: hiragana_25
+  - first:
+      213: -8695187587116259347
+    second: hiragana_26
+  - first:
+      213: 6388339472717066613
+    second: hiragana_27
+  - first:
+      213: 6399041848111400660
+    second: hiragana_28
+  - first:
+      213: 7904192898041847346
+    second: hiragana_29
+  - first:
+      213: 1169547302829568111
+    second: hiragana_30
+  - first:
+      213: -6526482368676997835
+    second: hiragana_31
+  - first:
+      213: -7740721200203294226
+    second: hiragana_32
+  - first:
+      213: 7629883960432409354
+    second: hiragana_33
+  - first:
+      213: -6900207378090841091
+    second: hiragana_34
+  - first:
+      213: 4732986603016369721
+    second: hiragana_35
+  - first:
+      213: 4884262630613327522
+    second: hiragana_36
+  - first:
+      213: -6747908898113229009
+    second: hiragana_37
+  - first:
+      213: 3434191399286814571
+    second: hiragana_38
+  - first:
+      213: -8911622347813682538
+    second: hiragana_39
+  - first:
+      213: -8996564279057068500
+    second: hiragana_40
+  - first:
+      213: -8103875988166603752
+    second: hiragana_41
+  - first:
+      213: -7891078307854081759
+    second: hiragana_42
+  - first:
+      213: 2716265384008068315
+    second: hiragana_43
+  - first:
+      213: -4349213658241865824
+    second: hiragana_44
+  - first:
+      213: -9120994449083858070
+    second: hiragana_45
+  externalObjects: {}
+  serializedVersion: 10
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: -1
+    aniso: -1
+    mipBias: -100
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  platformSettings:
+  - serializedVersion: 3
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: Windows Store Apps
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: tvOS
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: iPhone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: Lumin
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: hiragana_0
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 991
+        width: 98
+        height: 98
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f5dd59739da67c04685c5c096ea89c66
+      internalID: -5338410276628327622
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hiragana_1
+      rect:
+        serializedVersion: 2
+        x: 111
+        y: 991
+        width: 98
+        height: 98
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b3dec6b732d27474188f35323374d76c
+      internalID: -9099475562972229447
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hiragana_2
+      rect:
+        serializedVersion: 2
+        x: 221
+        y: 991
+        width: 98
+        height: 98
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fd49bf0e8224ed54a879692381efde6e
+      internalID: 9118964435472019680
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hiragana_3
+      rect:
+        serializedVersion: 2
+        x: 331
+        y: 991
+        width: 98
+        height: 98
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a6fc0429b04f1d34d9f74e2555d2149c
+      internalID: -4053009089681399451
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hiragana_4
+      rect:
+        serializedVersion: 2
+        x: 441
+        y: 991
+        width: 98
+        height: 98
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0d2ea15b3d0084549b4c7840840e0d26
+      internalID: -7634680470993888540
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hiragana_5
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 881
+        width: 98
+        height: 98
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 53e1610126b9ce34ca8559c3ec20b68c
+      internalID: 8644096933874317170
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hiragana_6
+      rect:
+        serializedVersion: 2
+        x: 111
+        y: 881
+        width: 98
+        height: 98
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 54a8ea8a78426384cb56da660cabfd55
+      internalID: -4847694873288618297
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hiragana_7
+      rect:
+        serializedVersion: 2
+        x: 221
+        y: 881
+        width: 98
+        height: 98
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d5658b64857b00a44bc533191128dd7b
+      internalID: 4017158599652692819
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hiragana_8
+      rect:
+        serializedVersion: 2
+        x: 331
+        y: 881
+        width: 98
+        height: 98
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fbc023f460805f744b1d1612b334fffd
+      internalID: 3135248499906915535
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hiragana_9
+      rect:
+        serializedVersion: 2
+        x: 441
+        y: 881
+        width: 98
+        height: 98
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e955f5fc2512e3149a82ae3743697edd
+      internalID: 527116763346140610
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hiragana_10
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 771
+        width: 98
+        height: 98
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 276ebb1a64495224285382f1ae903fec
+      internalID: 5053258467394036722
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hiragana_11
+      rect:
+        serializedVersion: 2
+        x: 111
+        y: 771
+        width: 98
+        height: 98
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d69aaf5149baa0c4a99b864793586eaf
+      internalID: -692101998479007247
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hiragana_12
+      rect:
+        serializedVersion: 2
+        x: 221
+        y: 771
+        width: 98
+        height: 98
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9515d4c14e8592c4bb692d79865b20a3
+      internalID: -5589557772207689046
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hiragana_13
+      rect:
+        serializedVersion: 2
+        x: 331
+        y: 771
+        width: 98
+        height: 98
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4780845a8b4e6534faccbef2656ab8fe
+      internalID: 5065011136352748492
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hiragana_14
+      rect:
+        serializedVersion: 2
+        x: 441
+        y: 771
+        width: 98
+        height: 98
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 94c1408c1475703488c312276c0ff79f
+      internalID: -5624832879133686831
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hiragana_15
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 661
+        width: 98
+        height: 98
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bb7624cf6dc743f4b8b1c98e3ccc0e56
+      internalID: -3839448718549532739
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hiragana_16
+      rect:
+        serializedVersion: 2
+        x: 111
+        y: 661
+        width: 98
+        height: 98
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 964b9b456c777944eafc08024d05c284
+      internalID: -7548641104136579432
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hiragana_17
+      rect:
+        serializedVersion: 2
+        x: 221
+        y: 661
+        width: 98
+        height: 98
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6efe8e0b11fa5544d94e592a0cfc82ac
+      internalID: -5912283739100981230
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hiragana_18
+      rect:
+        serializedVersion: 2
+        x: 331
+        y: 661
+        width: 98
+        height: 98
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2d198c70be134f740a88494b3b4addc7
+      internalID: 1101571594091869898
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hiragana_19
+      rect:
+        serializedVersion: 2
+        x: 441
+        y: 661
+        width: 98
+        height: 98
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8d77f0cf9a5300b478df571301722b06
+      internalID: 4396500459600654092
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hiragana_20
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 551
+        width: 98
+        height: 98
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7734dc10695473841bb9ca487fb68294
+      internalID: 2542836275471973119
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hiragana_21
+      rect:
+        serializedVersion: 2
+        x: 111
+        y: 551
+        width: 98
+        height: 98
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a23a47c22cde36f4daa7f56b08c84150
+      internalID: 4091592114800062239
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hiragana_22
+      rect:
+        serializedVersion: 2
+        x: 221
+        y: 551
+        width: 98
+        height: 98
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 713c3e700013aa84c84daf8769ec807b
+      internalID: 1216247045654143555
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hiragana_23
+      rect:
+        serializedVersion: 2
+        x: 331
+        y: 551
+        width: 98
+        height: 98
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4478aceac81e4e340a4cf7a5266441ea
+      internalID: -5520412892015091196
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hiragana_24
+      rect:
+        serializedVersion: 2
+        x: 441
+        y: 551
+        width: 98
+        height: 98
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 68397d2b918a9dd49afc6a054fc4d0e0
+      internalID: -2045133487475866992
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hiragana_25
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 441
+        width: 98
+        height: 98
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9a633921b123dbc46871eb4fd5536e45
+      internalID: -6190026775528261245
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hiragana_26
+      rect:
+        serializedVersion: 2
+        x: 111
+        y: 441
+        width: 98
+        height: 98
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 145e5fe235f61554eb680d6b1b5641ae
+      internalID: -8695187587116259347
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hiragana_27
+      rect:
+        serializedVersion: 2
+        x: 221
+        y: 441
+        width: 98
+        height: 98
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7ff312478be1501499ead2377f92b10f
+      internalID: 6388339472717066613
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hiragana_28
+      rect:
+        serializedVersion: 2
+        x: 331
+        y: 441
+        width: 98
+        height: 98
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 394372320f6703a4596265763c13c7fa
+      internalID: 6399041848111400660
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hiragana_29
+      rect:
+        serializedVersion: 2
+        x: 441
+        y: 441
+        width: 98
+        height: 98
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f04f2a99815a8564b8bd72905d97d241
+      internalID: 7904192898041847346
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hiragana_30
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 331
+        width: 98
+        height: 98
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 32edd3a3af86a1b4eabf2ed6bca79f32
+      internalID: 1169547302829568111
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hiragana_31
+      rect:
+        serializedVersion: 2
+        x: 111
+        y: 331
+        width: 98
+        height: 98
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6e15ed0f18dd3274784fd3de8421ca26
+      internalID: -6526482368676997835
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hiragana_32
+      rect:
+        serializedVersion: 2
+        x: 221
+        y: 331
+        width: 98
+        height: 98
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: dc7ac2921defa9c4fa81d6ed81a02146
+      internalID: -7740721200203294226
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hiragana_33
+      rect:
+        serializedVersion: 2
+        x: 331
+        y: 331
+        width: 98
+        height: 98
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 52c644ae129c6bc49b5da461007102e6
+      internalID: 7629883960432409354
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hiragana_34
+      rect:
+        serializedVersion: 2
+        x: 441
+        y: 331
+        width: 98
+        height: 98
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: aaeb1fca0d1739d4e9f514438c173310
+      internalID: -6900207378090841091
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hiragana_35
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 221
+        width: 98
+        height: 98
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8576ac628c2a0274a8c5e624876ed627
+      internalID: 4732986603016369721
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hiragana_36
+      rect:
+        serializedVersion: 2
+        x: 221
+        y: 221
+        width: 98
+        height: 98
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d721f51d6faf41e44b683b9b82a0e14c
+      internalID: 4884262630613327522
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hiragana_37
+      rect:
+        serializedVersion: 2
+        x: 441
+        y: 221
+        width: 98
+        height: 98
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 897ce7fc561ba6f438dfa7caca56f3f6
+      internalID: -6747908898113229009
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hiragana_38
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 111
+        width: 98
+        height: 98
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 52934072cecf0b046aded34f0b6949d8
+      internalID: 3434191399286814571
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hiragana_39
+      rect:
+        serializedVersion: 2
+        x: 111
+        y: 111
+        width: 98
+        height: 98
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 34e20695f51a8e74db5d50357ef9cdb5
+      internalID: -8911622347813682538
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hiragana_40
+      rect:
+        serializedVersion: 2
+        x: 221
+        y: 111
+        width: 98
+        height: 98
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0fa0c636994125b41bf8dfdb2f1aea49
+      internalID: -8996564279057068500
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hiragana_41
+      rect:
+        serializedVersion: 2
+        x: 331
+        y: 111
+        width: 98
+        height: 98
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4dca56f929954814f83119b16df20b7b
+      internalID: -8103875988166603752
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hiragana_42
+      rect:
+        serializedVersion: 2
+        x: 441
+        y: 111
+        width: 98
+        height: 98
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c5d6173efd3f74b4a872bb295b0747a1
+      internalID: -7891078307854081759
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hiragana_43
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 1
+        width: 98
+        height: 98
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5c2e551f5c5ad4f4ca56c0f148c30ea5
+      internalID: 2716265384008068315
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hiragana_44
+      rect:
+        serializedVersion: 2
+        x: 221
+        y: 1
+        width: 98
+        height: 98
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 587c890d881380c419dabf51c6662e04
+      internalID: -4349213658241865824
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hiragana_45
+      rect:
+        serializedVersion: 2
+        x: 441
+        y: 1
+        width: 98
+        height: 98
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 619c8489ec59a9a408538836493afdaa
+      internalID: -9120994449083858070
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+  spritePackingTag: 
+  pSDRemoveMatte: 0
+  pSDShowRemoveMatteOption: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

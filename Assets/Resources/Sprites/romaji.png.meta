@@ -1,0 +1,1279 @@
+fileFormatVersion: 2
+guid: dbaff855365eb664682e907c893d12e1
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 6167085862702950938
+    second: romaji_0
+  - first:
+      213: 3837165201296780923
+    second: romaji_1
+  - first:
+      213: -7346054529506039238
+    second: romaji_2
+  - first:
+      213: 5930684232303014340
+    second: romaji_3
+  - first:
+      213: -2135983425147615492
+    second: romaji_4
+  - first:
+      213: -356203228510149053
+    second: romaji_5
+  - first:
+      213: -7640954946634240217
+    second: romaji_6
+  - first:
+      213: 9042271727267864926
+    second: romaji_7
+  - first:
+      213: 2592566411856262019
+    second: romaji_8
+  - first:
+      213: 6719402106044781648
+    second: romaji_9
+  - first:
+      213: 1536204467329061712
+    second: romaji_10
+  - first:
+      213: 5953365969969247753
+    second: romaji_11
+  - first:
+      213: -3825495042435028632
+    second: romaji_12
+  - first:
+      213: 6262111407249133298
+    second: romaji_13
+  - first:
+      213: -204067732968259336
+    second: romaji_14
+  - first:
+      213: -6067600875926026683
+    second: romaji_15
+  - first:
+      213: 664574134050210426
+    second: romaji_16
+  - first:
+      213: -7561109203324416753
+    second: romaji_17
+  - first:
+      213: 7372679610632163288
+    second: romaji_18
+  - first:
+      213: 2880818466565847909
+    second: romaji_19
+  - first:
+      213: 6916929594533927779
+    second: romaji_20
+  - first:
+      213: -2191138951769595045
+    second: romaji_21
+  - first:
+      213: -1276113923231549406
+    second: romaji_22
+  - first:
+      213: -2901423167291903050
+    second: romaji_23
+  - first:
+      213: -1963384432920048461
+    second: romaji_24
+  - first:
+      213: -6053625652709820161
+    second: romaji_25
+  - first:
+      213: -4640941156467220053
+    second: romaji_26
+  - first:
+      213: -6366577025175806290
+    second: romaji_27
+  - first:
+      213: -6067208235368180880
+    second: romaji_28
+  - first:
+      213: 7189211397957760277
+    second: romaji_29
+  - first:
+      213: 8611889921935509507
+    second: romaji_30
+  - first:
+      213: -6363423904235429195
+    second: romaji_31
+  - first:
+      213: 5657930788962214884
+    second: romaji_32
+  - first:
+      213: 668903439147895918
+    second: romaji_33
+  - first:
+      213: -8912216015038445078
+    second: romaji_34
+  - first:
+      213: -1265078042922478309
+    second: romaji_35
+  - first:
+      213: -7334667504793125294
+    second: romaji_36
+  - first:
+      213: -737672521514310774
+    second: romaji_37
+  - first:
+      213: -8251736753000864452
+    second: romaji_38
+  - first:
+      213: 7018933579391433382
+    second: romaji_39
+  - first:
+      213: 2559822548526606017
+    second: romaji_40
+  - first:
+      213: -5635464968221504558
+    second: romaji_41
+  - first:
+      213: -3691432990617567894
+    second: romaji_42
+  - first:
+      213: -3014479824065647070
+    second: romaji_43
+  - first:
+      213: -3526079267622461400
+    second: romaji_44
+  - first:
+      213: 8393927998885822937
+    second: romaji_45
+  externalObjects: {}
+  serializedVersion: 10
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: -1
+    aniso: -1
+    mipBias: -100
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  platformSettings:
+  - serializedVersion: 3
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: Windows Store Apps
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: tvOS
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: iPhone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: Lumin
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: romaji_0
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 991
+        width: 98
+        height: 98
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e17eb1d5c69e1614d8e9d3bf8948262a
+      internalID: 6167085862702950938
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: romaji_1
+      rect:
+        serializedVersion: 2
+        x: 111
+        y: 991
+        width: 98
+        height: 98
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 42ae4519505106940b470dca9068c529
+      internalID: 3837165201296780923
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: romaji_2
+      rect:
+        serializedVersion: 2
+        x: 221
+        y: 991
+        width: 98
+        height: 98
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 573255000692c0947b6a5dedebfe6869
+      internalID: -7346054529506039238
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: romaji_3
+      rect:
+        serializedVersion: 2
+        x: 331
+        y: 991
+        width: 98
+        height: 98
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a9e6377f8fed1f54e88a452646fcfc98
+      internalID: 5930684232303014340
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: romaji_4
+      rect:
+        serializedVersion: 2
+        x: 441
+        y: 991
+        width: 98
+        height: 98
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9b949628e7cfc0a4c99d7d0442f7e27d
+      internalID: -2135983425147615492
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: romaji_5
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 881
+        width: 98
+        height: 98
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d4e350c77edbce349abd5ef883982a10
+      internalID: -356203228510149053
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: romaji_6
+      rect:
+        serializedVersion: 2
+        x: 111
+        y: 881
+        width: 98
+        height: 98
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6ad514cb93a6afa459816045edd3665f
+      internalID: -7640954946634240217
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: romaji_7
+      rect:
+        serializedVersion: 2
+        x: 221
+        y: 881
+        width: 98
+        height: 98
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bd8ab5a8add1f6342bd0567e72cdb6df
+      internalID: 9042271727267864926
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: romaji_8
+      rect:
+        serializedVersion: 2
+        x: 331
+        y: 881
+        width: 98
+        height: 98
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6a20d04b94493134dba6b7bb930dd4a7
+      internalID: 2592566411856262019
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: romaji_9
+      rect:
+        serializedVersion: 2
+        x: 441
+        y: 881
+        width: 98
+        height: 98
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 575e62a2d51dbbc43a164f6eaeb2dc77
+      internalID: 6719402106044781648
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: romaji_10
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 771
+        width: 98
+        height: 98
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 93183c79fbf9cbe4e85726e7faedb954
+      internalID: 1536204467329061712
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: romaji_11
+      rect:
+        serializedVersion: 2
+        x: 111
+        y: 771
+        width: 98
+        height: 98
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 68fee24359077b44db77bcb6b2e1f15e
+      internalID: 5953365969969247753
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: romaji_12
+      rect:
+        serializedVersion: 2
+        x: 221
+        y: 771
+        width: 98
+        height: 98
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 76720342f8c87364aa36d4c1a9e61723
+      internalID: -3825495042435028632
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: romaji_13
+      rect:
+        serializedVersion: 2
+        x: 331
+        y: 771
+        width: 98
+        height: 98
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7688f5bc545f3bf4abe507262a8100f3
+      internalID: 6262111407249133298
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: romaji_14
+      rect:
+        serializedVersion: 2
+        x: 441
+        y: 771
+        width: 98
+        height: 98
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a5da4516066625d43806db1e2e40c67f
+      internalID: -204067732968259336
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: romaji_15
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 661
+        width: 98
+        height: 98
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cc2fc227e6f332a41abd6c2dc7c37a0d
+      internalID: -6067600875926026683
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: romaji_16
+      rect:
+        serializedVersion: 2
+        x: 111
+        y: 661
+        width: 98
+        height: 98
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7fc87fbbcb636ba4db2357faf21123c6
+      internalID: 664574134050210426
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: romaji_17
+      rect:
+        serializedVersion: 2
+        x: 221
+        y: 661
+        width: 98
+        height: 98
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3c1354c97fbecf34080067196808fba5
+      internalID: -7561109203324416753
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: romaji_18
+      rect:
+        serializedVersion: 2
+        x: 331
+        y: 661
+        width: 98
+        height: 98
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6ee0e78116fa7ec4fbee2ce12047e364
+      internalID: 7372679610632163288
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: romaji_19
+      rect:
+        serializedVersion: 2
+        x: 441
+        y: 661
+        width: 98
+        height: 98
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 852f20d91125beb45abdb2ff243917a8
+      internalID: 2880818466565847909
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: romaji_20
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 551
+        width: 98
+        height: 98
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9f5d95cfa24ff8b47b084c5b1b7ea242
+      internalID: 6916929594533927779
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: romaji_21
+      rect:
+        serializedVersion: 2
+        x: 111
+        y: 551
+        width: 98
+        height: 98
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 43b552ad45374bb45a8430649c41cd60
+      internalID: -2191138951769595045
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: romaji_22
+      rect:
+        serializedVersion: 2
+        x: 221
+        y: 551
+        width: 98
+        height: 98
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ea5b5442a9ff00e49a2517be4bfd8d47
+      internalID: -1276113923231549406
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: romaji_23
+      rect:
+        serializedVersion: 2
+        x: 331
+        y: 551
+        width: 98
+        height: 98
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 06aa4b951d4ce5c4b80b651a728acb1a
+      internalID: -2901423167291903050
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: romaji_24
+      rect:
+        serializedVersion: 2
+        x: 441
+        y: 551
+        width: 98
+        height: 98
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0bfdc29d8bb3e7d4eb4c47a3eceeb723
+      internalID: -1963384432920048461
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: romaji_25
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 441
+        width: 98
+        height: 98
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 835ccd6035392c0459089c1829ebdec7
+      internalID: -6053625652709820161
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: romaji_26
+      rect:
+        serializedVersion: 2
+        x: 111
+        y: 441
+        width: 98
+        height: 98
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 92fd4169f4cdbb24ebedd8dcd9f05a98
+      internalID: -4640941156467220053
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: romaji_27
+      rect:
+        serializedVersion: 2
+        x: 221
+        y: 441
+        width: 98
+        height: 98
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4ef0f732fd98c9b409885beaeb8d62a2
+      internalID: -6366577025175806290
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: romaji_28
+      rect:
+        serializedVersion: 2
+        x: 331
+        y: 441
+        width: 98
+        height: 98
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 51e037d2303eeaa478adf289b75c04b8
+      internalID: -6067208235368180880
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: romaji_29
+      rect:
+        serializedVersion: 2
+        x: 441
+        y: 441
+        width: 98
+        height: 98
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 85e77426be0ecbf4ab5792d2f423e47d
+      internalID: 7189211397957760277
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: romaji_30
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 331
+        width: 98
+        height: 98
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d47d9df61fde99246921f7a6401180d8
+      internalID: 8611889921935509507
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: romaji_31
+      rect:
+        serializedVersion: 2
+        x: 111
+        y: 331
+        width: 98
+        height: 98
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0cb836c72eb44b54183493a608e19ae1
+      internalID: -6363423904235429195
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: romaji_32
+      rect:
+        serializedVersion: 2
+        x: 221
+        y: 331
+        width: 98
+        height: 98
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d8632cbf466f047469305ba88dfbea78
+      internalID: 5657930788962214884
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: romaji_33
+      rect:
+        serializedVersion: 2
+        x: 331
+        y: 331
+        width: 98
+        height: 98
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3adb482570a858646a19b82f9a8e0a3a
+      internalID: 668903439147895918
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: romaji_34
+      rect:
+        serializedVersion: 2
+        x: 441
+        y: 331
+        width: 98
+        height: 98
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d1e70df7b6a55d94aa23e2c23b7921ad
+      internalID: -8912216015038445078
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: romaji_35
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 221
+        width: 98
+        height: 98
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 645ed91d35efdd14e8e12c2581e0f99b
+      internalID: -1265078042922478309
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: romaji_36
+      rect:
+        serializedVersion: 2
+        x: 221
+        y: 221
+        width: 98
+        height: 98
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0168e8ebd4c9e364897b0cd60705753d
+      internalID: -7334667504793125294
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: romaji_37
+      rect:
+        serializedVersion: 2
+        x: 441
+        y: 221
+        width: 98
+        height: 98
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7da5c16765099fc44a25282e93f77fc7
+      internalID: -737672521514310774
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: romaji_38
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 111
+        width: 98
+        height: 98
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f5c2fad363123ed4fb30595b510eccc0
+      internalID: -8251736753000864452
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: romaji_39
+      rect:
+        serializedVersion: 2
+        x: 111
+        y: 111
+        width: 98
+        height: 98
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4609f002bc9a6154c9f03855f2d6c5fb
+      internalID: 7018933579391433382
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: romaji_40
+      rect:
+        serializedVersion: 2
+        x: 221
+        y: 111
+        width: 98
+        height: 98
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fc70b17c17e0aad4bb57bd2c6c4bbf59
+      internalID: 2559822548526606017
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: romaji_41
+      rect:
+        serializedVersion: 2
+        x: 331
+        y: 111
+        width: 98
+        height: 98
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6aa0f5164c06f37458984b0a18fabae9
+      internalID: -5635464968221504558
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: romaji_42
+      rect:
+        serializedVersion: 2
+        x: 441
+        y: 111
+        width: 98
+        height: 98
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6691d80bdf58f4241a7b0652f79767ea
+      internalID: -3691432990617567894
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: romaji_43
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 1
+        width: 98
+        height: 98
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 38c5355e1be893646bffa4e068e38b11
+      internalID: -3014479824065647070
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: romaji_44
+      rect:
+        serializedVersion: 2
+        x: 221
+        y: 1
+        width: 98
+        height: 98
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 88f693c7944eb894f9500e722772ad7d
+      internalID: -3526079267622461400
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: romaji_45
+      rect:
+        serializedVersion: 2
+        x: 441
+        y: 1
+        width: 98
+        height: 98
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 54ba86916952f064d90a91b53016c6e3
+      internalID: 8393927998885822937
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+  spritePackingTag: 
+  pSDRemoveMatte: 0
+  pSDShowRemoveMatteOption: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

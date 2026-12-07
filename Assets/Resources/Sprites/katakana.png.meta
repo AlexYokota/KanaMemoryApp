@@ -1,0 +1,1279 @@
+fileFormatVersion: 2
+guid: 5ece44c05da104a408a950a1912b7f48
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 4097538547088361535
+    second: katakana_0
+  - first:
+      213: -6920299336847959015
+    second: katakana_1
+  - first:
+      213: 5492463126394296668
+    second: katakana_2
+  - first:
+      213: -3907351573020331594
+    second: katakana_3
+  - first:
+      213: -1775211979575622760
+    second: katakana_4
+  - first:
+      213: 8529004768295381826
+    second: katakana_5
+  - first:
+      213: -7799355708792105464
+    second: katakana_6
+  - first:
+      213: -2096625959588558952
+    second: katakana_7
+  - first:
+      213: 2528199541647480008
+    second: katakana_8
+  - first:
+      213: -6170750267062700650
+    second: katakana_9
+  - first:
+      213: 7656473087950032476
+    second: katakana_10
+  - first:
+      213: -297863315996509866
+    second: katakana_11
+  - first:
+      213: 210581422583116510
+    second: katakana_12
+  - first:
+      213: 3985134637804492191
+    second: katakana_13
+  - first:
+      213: 317806201161901937
+    second: katakana_14
+  - first:
+      213: -6934056952055629129
+    second: katakana_15
+  - first:
+      213: 4513116003474358806
+    second: katakana_16
+  - first:
+      213: -4665096177329400396
+    second: katakana_17
+  - first:
+      213: 2430356945673380211
+    second: katakana_18
+  - first:
+      213: -3017428741148481201
+    second: katakana_19
+  - first:
+      213: -5779695218681854023
+    second: katakana_20
+  - first:
+      213: -6827933853206201887
+    second: katakana_21
+  - first:
+      213: -6689335826453576554
+    second: katakana_22
+  - first:
+      213: -7503137966536347110
+    second: katakana_23
+  - first:
+      213: 284121672325280904
+    second: katakana_24
+  - first:
+      213: -5918730568362745033
+    second: katakana_25
+  - first:
+      213: -1377066284942102965
+    second: katakana_26
+  - first:
+      213: 8399922202114730001
+    second: katakana_27
+  - first:
+      213: 9044993076233498605
+    second: katakana_28
+  - first:
+      213: 122907857738829140
+    second: katakana_29
+  - first:
+      213: -4834373916978989071
+    second: katakana_30
+  - first:
+      213: 4702802744069103997
+    second: katakana_31
+  - first:
+      213: -3499785104375139550
+    second: katakana_32
+  - first:
+      213: 7600907602804651286
+    second: katakana_33
+  - first:
+      213: 5665999194364330587
+    second: katakana_34
+  - first:
+      213: -7125416736216587804
+    second: katakana_35
+  - first:
+      213: 1471396607819197531
+    second: katakana_36
+  - first:
+      213: -3134928101394835310
+    second: katakana_37
+  - first:
+      213: 4155399184076393821
+    second: katakana_38
+  - first:
+      213: 8616030662204227621
+    second: katakana_39
+  - first:
+      213: -964114596965095604
+    second: katakana_40
+  - first:
+      213: 523019881873739661
+    second: katakana_41
+  - first:
+      213: -8341660125227801577
+    second: katakana_42
+  - first:
+      213: -1519135822181081755
+    second: katakana_43
+  - first:
+      213: -4489198834322494926
+    second: katakana_44
+  - first:
+      213: -2454905898574315691
+    second: katakana_45
+  externalObjects: {}
+  serializedVersion: 10
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: -1
+    aniso: -1
+    mipBias: -100
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  platformSettings:
+  - serializedVersion: 3
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: Windows Store Apps
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: tvOS
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: iPhone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: Lumin
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: katakana_0
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 991
+        width: 98
+        height: 98
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0051ffbfc8ebeab41a4b6e148d2f3ac6
+      internalID: 4097538547088361535
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: katakana_1
+      rect:
+        serializedVersion: 2
+        x: 111
+        y: 991
+        width: 98
+        height: 98
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 71507a4a4da18174ca4ece1443ff645e
+      internalID: -6920299336847959015
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: katakana_2
+      rect:
+        serializedVersion: 2
+        x: 221
+        y: 991
+        width: 98
+        height: 98
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 21c790620cf843046ba85a8cb44c1333
+      internalID: 5492463126394296668
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: katakana_3
+      rect:
+        serializedVersion: 2
+        x: 331
+        y: 991
+        width: 98
+        height: 98
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f34f5d57999380b408e28a92494dc513
+      internalID: -3907351573020331594
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: katakana_4
+      rect:
+        serializedVersion: 2
+        x: 441
+        y: 991
+        width: 98
+        height: 98
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6998c039fe325534695f3e89ebdc584f
+      internalID: -1775211979575622760
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: katakana_5
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 881
+        width: 98
+        height: 98
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 24b33576dda7f6240b465fddbe0ae522
+      internalID: 8529004768295381826
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: katakana_6
+      rect:
+        serializedVersion: 2
+        x: 111
+        y: 881
+        width: 98
+        height: 98
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 66d627292bd84a543b4a9bc4439455ca
+      internalID: -7799355708792105464
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: katakana_7
+      rect:
+        serializedVersion: 2
+        x: 221
+        y: 881
+        width: 98
+        height: 98
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 85fbd942b4257ec4cbc2d818b2c62e1a
+      internalID: -2096625959588558952
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: katakana_8
+      rect:
+        serializedVersion: 2
+        x: 331
+        y: 881
+        width: 98
+        height: 98
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 033bab3ddbad3f04facbc7e1b286b8b5
+      internalID: 2528199541647480008
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: katakana_9
+      rect:
+        serializedVersion: 2
+        x: 441
+        y: 881
+        width: 98
+        height: 98
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 91abc7efc02ceca479cebedd8473f81d
+      internalID: -6170750267062700650
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: katakana_10
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 771
+        width: 98
+        height: 98
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: dce482e2c75f66e4db1bf49b2b72d940
+      internalID: 7656473087950032476
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: katakana_11
+      rect:
+        serializedVersion: 2
+        x: 111
+        y: 771
+        width: 98
+        height: 98
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ad5a2a014c6ca2c46bf09de7c16f74c7
+      internalID: -297863315996509866
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: katakana_12
+      rect:
+        serializedVersion: 2
+        x: 221
+        y: 771
+        width: 98
+        height: 98
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6bb95b623f23b414cb39b4d5e29de181
+      internalID: 210581422583116510
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: katakana_13
+      rect:
+        serializedVersion: 2
+        x: 331
+        y: 771
+        width: 98
+        height: 98
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 81de5eeb50a03124f8a7e1ae179dd87c
+      internalID: 3985134637804492191
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: katakana_14
+      rect:
+        serializedVersion: 2
+        x: 441
+        y: 771
+        width: 98
+        height: 98
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d49d9006ba0340642a6d07f98fd93474
+      internalID: 317806201161901937
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: katakana_15
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 661
+        width: 98
+        height: 98
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: de1a6d1c93250414db21bd635228d23e
+      internalID: -6934056952055629129
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: katakana_16
+      rect:
+        serializedVersion: 2
+        x: 111
+        y: 661
+        width: 98
+        height: 98
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 80042085f078ae24d90077b8070a5c57
+      internalID: 4513116003474358806
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: katakana_17
+      rect:
+        serializedVersion: 2
+        x: 221
+        y: 661
+        width: 98
+        height: 98
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ab77d145e0afc8f40b913a1c83e87269
+      internalID: -4665096177329400396
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: katakana_18
+      rect:
+        serializedVersion: 2
+        x: 331
+        y: 661
+        width: 98
+        height: 98
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 84373485a08c00147ad372ea80ffcdc3
+      internalID: 2430356945673380211
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: katakana_19
+      rect:
+        serializedVersion: 2
+        x: 441
+        y: 661
+        width: 98
+        height: 98
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0575382eaf6b36847be9510740b4e435
+      internalID: -3017428741148481201
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: katakana_20
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 551
+        width: 98
+        height: 98
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 36b492e8b4e4b9143be0d94813aa8da4
+      internalID: -5779695218681854023
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: katakana_21
+      rect:
+        serializedVersion: 2
+        x: 111
+        y: 551
+        width: 98
+        height: 98
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 21891d4a332d2e84dbdbdfb19a872435
+      internalID: -6827933853206201887
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: katakana_22
+      rect:
+        serializedVersion: 2
+        x: 221
+        y: 551
+        width: 98
+        height: 98
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9ab7a95139013af468551f95514c2f36
+      internalID: -6689335826453576554
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: katakana_23
+      rect:
+        serializedVersion: 2
+        x: 331
+        y: 551
+        width: 98
+        height: 98
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0fda3e9e79ef9a942a9f5be5dc75515b
+      internalID: -7503137966536347110
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: katakana_24
+      rect:
+        serializedVersion: 2
+        x: 441
+        y: 551
+        width: 98
+        height: 98
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: add4e32ec7d031c4ca3225bc2feda349
+      internalID: 284121672325280904
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: katakana_25
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 441
+        width: 98
+        height: 98
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f18dc882359e78b499fecb51ae737ae9
+      internalID: -5918730568362745033
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: katakana_26
+      rect:
+        serializedVersion: 2
+        x: 111
+        y: 441
+        width: 98
+        height: 98
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 746695329555dbc4f8f40ae0888503ae
+      internalID: -1377066284942102965
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: katakana_27
+      rect:
+        serializedVersion: 2
+        x: 221
+        y: 441
+        width: 98
+        height: 98
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ca3797c8e743aee4897e2fa772acd424
+      internalID: 8399922202114730001
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: katakana_28
+      rect:
+        serializedVersion: 2
+        x: 331
+        y: 441
+        width: 98
+        height: 98
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 904eeb573e9fbe74b9a4f532ca8b81a7
+      internalID: 9044993076233498605
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: katakana_29
+      rect:
+        serializedVersion: 2
+        x: 441
+        y: 441
+        width: 98
+        height: 98
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 090e45e729353e74480a27267db2f25e
+      internalID: 122907857738829140
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: katakana_30
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 331
+        width: 98
+        height: 98
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1beb5ca30c3e23a4580d4cd79516efad
+      internalID: -4834373916978989071
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: katakana_31
+      rect:
+        serializedVersion: 2
+        x: 111
+        y: 331
+        width: 98
+        height: 98
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c8c486001af767e4aa40181dc40c83f3
+      internalID: 4702802744069103997
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: katakana_32
+      rect:
+        serializedVersion: 2
+        x: 221
+        y: 331
+        width: 98
+        height: 98
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6b1fdec67ba11be40a55ec711fc6c8b4
+      internalID: -3499785104375139550
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: katakana_33
+      rect:
+        serializedVersion: 2
+        x: 331
+        y: 331
+        width: 98
+        height: 98
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ffe211544f9a7c347a0da863b46f1365
+      internalID: 7600907602804651286
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: katakana_34
+      rect:
+        serializedVersion: 2
+        x: 441
+        y: 331
+        width: 98
+        height: 98
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d9c6abd98b64af54b9c4b4a16b8f8a7c
+      internalID: 5665999194364330587
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: katakana_35
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 221
+        width: 98
+        height: 98
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3d290cce05826a345a192a442a5f5580
+      internalID: -7125416736216587804
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: katakana_36
+      rect:
+        serializedVersion: 2
+        x: 221
+        y: 221
+        width: 98
+        height: 98
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: beb669ee97293d944af632620fbedaaf
+      internalID: 1471396607819197531
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: katakana_37
+      rect:
+        serializedVersion: 2
+        x: 441
+        y: 221
+        width: 98
+        height: 98
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 47fe62e960926be40959c542450d8bb4
+      internalID: -3134928101394835310
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: katakana_38
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 111
+        width: 98
+        height: 98
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fba812213e1ec884396f68d7360ff999
+      internalID: 4155399184076393821
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: katakana_39
+      rect:
+        serializedVersion: 2
+        x: 111
+        y: 111
+        width: 98
+        height: 98
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3c4f52afcdae1854f9f4d36b5b4627d5
+      internalID: 8616030662204227621
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: katakana_40
+      rect:
+        serializedVersion: 2
+        x: 221
+        y: 111
+        width: 98
+        height: 98
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ed6e1fa1305bad5438ba02bba4b82c33
+      internalID: -964114596965095604
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: katakana_41
+      rect:
+        serializedVersion: 2
+        x: 331
+        y: 111
+        width: 98
+        height: 98
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 06226dc658e83514793956d5e434452b
+      internalID: 523019881873739661
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: katakana_42
+      rect:
+        serializedVersion: 2
+        x: 441
+        y: 111
+        width: 98
+        height: 98
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d74da25c6c520d34893d05ed45514630
+      internalID: -8341660125227801577
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: katakana_43
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 1
+        width: 98
+        height: 98
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7314a6b5845362c4d82d5345228798dd
+      internalID: -1519135822181081755
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: katakana_44
+      rect:
+        serializedVersion: 2
+        x: 221
+        y: 1
+        width: 98
+        height: 98
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bc0975a177238a04990aee33a05ed53c
+      internalID: -4489198834322494926
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: katakana_45
+      rect:
+        serializedVersion: 2
+        x: 441
+        y: 1
+        width: 98
+        height: 98
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cf7a1e6732ffaae498cce9351062c569
+      internalID: -2454905898574315691
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+  spritePackingTag: 
+  pSDRemoveMatte: 0
+  pSDShowRemoveMatteOption: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
