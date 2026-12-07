@@ -10,7 +10,7 @@ Unity · C# · Android · **Retired**, previously published on Google Play as a 
 
 Kana Memory is a classic flip-and-match game built to train reading Hiragana and Katakana. Every card hides a character, and its partner is the same sound in another writing system. You pick which two systems to pair, choose a difficulty and try to clear the board in as few guesses as possible. Your best result is remembered per difficulty and per pairing.
 
-The app ran on Google Play for about two years as a test project. I took it down because the constant updates required by changing Google policies were not worth the maintenance for a small side project. The source is kept here as a record of the project.
+The app ran on Google Play for about two years as a test project. It never reached more than a couple hundred users at best and was taken down due to the high need of maintenance required by google policy changes. 
 
 ![The main menu with the pair selection and difficulty slider](preview1.png)
 
